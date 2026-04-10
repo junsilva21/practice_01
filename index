@@ -1,0 +1,61 @@
+
+
+
+
+
+<!DOCTYPE html>
+
+
+
+
+
+
+<html lang="ko">
+<head>
+	<title>네이버 웹툰</title>
+	<link rel="icon" href="https://shared-comic.pstatic.net/favicon/favicon_96x96.ico" type="image/x-icon">
+
+
+	<link rel="stylesheet" type="text/css" href="https://ssl.pstatic.net/static/wcc/kw-owner/prod-1.0/index.css?v=202604101220"/>
+
+	<link rel="canonical" href="https://m.comic.naver.com/index" />
+	<meta name="google-site-verification" content="6Wv2YrpTSpapViVikuUS-ebAqZDiKxcrDV_clkRzH9A" />
+	<meta charset="utf-8" />
+	<meta http-equiv="x-ua-compatible" content="ie=edge" />
+	<meta property="og:type" content="article">
+	<meta property="og:article:author" content="네이버 웹툰">
+	<meta property="og:article:author:url" content="https://comic.naver.com">
+	<meta property="og:title" content="">
+	<meta property="og:image" content="https://ssl.pstatic.net/static/comic/images/og_tag_v3.png">
+	<meta property="og:description" content="매일매일 새로운 재미, 네이버 웹툰.">
+
+	<script>
+		if (/MSIE \d|Trident.*rv:/.test(navigator.userAgent)) {
+			window.location = 'microsoft-edge:' + window.location;
+			setTimeout(function () {
+				window.location = 'https://go.microsoft.com/fwlink/?linkid=2135547';
+			}, 1);
+		}
+	</script>
+	<script async src='https://ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js'></script>
+	<script>
+		var ccsrv = 'cc.naver.com';
+		window.gladsdk = window.gladsdk || { cmd: [] };
+	</script>
+
+</head>
+
+<body>
+<div id="root"></div>
+</body>
+
+
+<script type="text/javascript" src="https://ssl.pstatic.net/static/wcc/kw-owner/prod-1.0/index.js?v=202604101220"></script>
+<script type="text/javascript" src="/runtime-db134dedda8e8a88b10e.js"></script>
+<script type="text/javascript" src="/vendor-react-bd467bb0453c45f34bd0.js"></script>
+<script type="text/javascript" src="/vendor-react-common-52aca08819c9a3140bc3.js"></script>
+<script type="text/javascript" src="/vendor-common-c12c88c726f82bfdd08e.js"></script>
+<script type="text/javascript" src="/vendor-log-aac307262972041e6b6f.js"></script>
+<script type="text/javascript" src="/router-3300499bf047eb3b1ac4.js"></script>
+</html>
+
